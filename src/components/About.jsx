@@ -1,5 +1,5 @@
 import React from 'react';
-import { GraduationCap, Briefcase, Award, Code, CheckCircle2, Terminal } from 'lucide-react';
+import { GraduationCap, Briefcase, Award, Code, Terminal } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 export default function About() {
@@ -34,25 +34,25 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-24 relative bg-slate-900/60">
+    <section id="about" className="py-16 sm:py-24 relative bg-slate-900/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-3 sm:space-y-4">
           <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-xs font-semibold text-blue-400">
             <GraduationCap className="w-4 h-4" />
             <span>BACKGROUND & EXPERIENCE</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight">
             About <span className="gradient-text">Me</span>
           </h2>
           <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full" />
         </div>
 
-        {/* Two-Column Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        {/* Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
           
-          {/* Left Column: Interactive Code Card & Quick Highlights */}
+          {/* Left Column: Code Window & Quick Stats */}
           <motion.div
             className="lg:col-span-5 space-y-6"
             initial={{ opacity: 0, x: -30 }}
@@ -72,35 +72,34 @@ export default function About() {
                   <Terminal className="w-3.5 h-3.5 text-blue-400" />
                   <span>adith_profile.json</span>
                 </div>
-                <div className="w-12" />
+                <div className="w-10" />
               </div>
 
-              <div className="p-5 font-mono text-xs sm:text-sm text-slate-300 space-y-2 overflow-x-auto">
+              <div className="p-4 sm:p-5 font-mono text-[11px] xs:text-xs sm:text-sm text-slate-300 space-y-1.5 overflow-x-auto">
                 <div><span className="text-purple-400">const</span> <span className="text-blue-400">developer</span> = &#123;</div>
-                <div className="pl-4"><span className="text-slate-400">name:</span> <span className="text-emerald-300">'Adith P'</span>,</div>
-                <div className="pl-4"><span className="text-slate-400">education:</span> <span className="text-emerald-300">'3rd Year B.Tech IT @ CUSAT'</span>,</div>
-                <div className="pl-4"><span className="text-slate-400">university:</span> <span className="text-emerald-300">'Cochin University of Science and Tech'</span>,</div>
-                <div className="pl-4"><span className="text-slate-400">primaryFocus:</span> [<span className="text-amber-300">'Full Stack Web'</span>, <span className="text-amber-300">'Flutter Apps'</span>],</div>
-                <div className="pl-4"><span className="text-slate-400">internships:</span> <span className="text-cyan-400">2</span>,</div>
-                <div className="pl-4"><span className="text-slate-400">location:</span> <span className="text-emerald-300">'Kerala, India'</span>,</div>
-                <div className="pl-4"><span className="text-slate-400">passion:</span> <span className="text-emerald-300">'Building impactful software solutions'</span></div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">name:</span> <span className="text-emerald-300">'Adith P'</span>,</div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">education:</span> <span className="text-emerald-300">'3rd Year B.Tech IT @ CUSAT'</span>,</div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">university:</span> <span className="text-emerald-300">'Cochin Univ of Sci & Tech'</span>,</div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">primaryFocus:</span> [<span className="text-amber-300">'Full Stack Web'</span>, <span className="text-amber-300">'Flutter Apps'</span>],</div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">internships:</span> <span className="text-cyan-400">2</span>,</div>
+                <div className="pl-3 sm:pl-4"><span className="text-slate-400">location:</span> <span className="text-emerald-300">'Kerala, India'</span></div>
                 <div>&#125;;</div>
               </div>
             </div>
 
             {/* Quick Stats Grid */}
-            <div className="grid grid-cols-3 gap-4">
-              <div className="p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
-                <p className="text-2xl font-bold text-blue-400">3rd Year</p>
-                <p className="text-xs text-slate-400 mt-1">B.Tech IT CUSAT</p>
+            <div className="grid grid-cols-3 gap-2 sm:gap-4">
+              <div className="p-3 sm:p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
+                <p className="text-lg sm:text-2xl font-bold text-blue-400">3rd Year</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">B.Tech IT CUSAT</p>
               </div>
-              <div className="p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
-                <p className="text-2xl font-bold text-purple-400">2 Internships</p>
-                <p className="text-xs text-slate-400 mt-1">Web & Mobile</p>
+              <div className="p-3 sm:p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
+                <p className="text-lg sm:text-2xl font-bold text-purple-400">2 Roles</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">Web & Mobile</p>
               </div>
-              <div className="p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
-                <p className="text-2xl font-bold text-emerald-400">3+ Projects</p>
-                <p className="text-xs text-slate-400 mt-1">Production Ready</p>
+              <div className="p-3 sm:p-4 rounded-xl bg-slate-800/50 border border-slate-700/60 text-center">
+                <p className="text-lg sm:text-2xl font-bold text-emerald-400">3+ Apps</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">Built & Tested</p>
               </div>
             </div>
 
@@ -108,58 +107,63 @@ export default function About() {
 
           {/* Right Column: Bio Paragraph & Experience Timeline */}
           <motion.div
-            className="lg:col-span-7 space-y-8"
+            className="lg:col-span-7 space-y-6 sm:space-y-8"
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            {/* Bio Paragraph */}
-            <div className="space-y-4">
-              <h3 className="text-2xl font-bold text-white">
+            {/* Bio */}
+            <div className="space-y-3 sm:space-y-4">
+              <h3 className="text-xl sm:text-2xl font-bold text-white">
                 Passionate IT Student & Multidisciplinary Engineer
               </h3>
-              <p className="text-slate-300 leading-relaxed">
+              <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
                 I am currently pursuing my B.Tech degree in Information Technology at Cochin University of Science and Technology (CUSAT). 
                 I have a strong drive for building efficient web services and intuitive mobile experiences that provide real value to users.
               </p>
-              <p className="text-slate-400 leading-relaxed">
+              <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
                 Over the course of my academic journey and internship experiences at <strong className="text-slate-200">Mindlabs Systems</strong> and <strong className="text-slate-200">Strokx Technologies</strong>, 
                 I have mastered building full-stack applications with React, Node.js, MySQL, and cross-platform apps with Flutter and Firebase.
               </p>
             </div>
 
             {/* Experience Cards */}
-            <div className="space-y-4 pt-2">
-              <h4 className="text-lg font-semibold text-slate-200 flex items-center space-x-2">
+            <div className="space-y-3 sm:space-y-4 pt-1">
+              <h4 className="text-base sm:text-lg font-semibold text-slate-200 flex items-center space-x-2">
                 <Briefcase className="w-5 h-5 text-blue-400" />
-                <span>Experience & Roles</span>
+                <span>Experience & Leadership</span>
               </h4>
 
-              <div className="space-y-4">
+              <div className="space-y-3 sm:space-y-4">
                 {experiences.map((exp, idx) => {
                   const Icon = exp.icon;
                   return (
                     <div
                       key={idx}
-                      className="p-5 rounded-2xl bg-glass-card transition-all hover:translate-x-1"
+                      className="p-4 sm:p-5 rounded-2xl bg-glass-card transition-all hover:translate-x-1"
                     >
-                      <div className="flex items-start justify-between">
-                        <div className="flex items-start space-x-4">
-                          <div className={`p-3 rounded-xl border ${exp.color} shrink-0 mt-1`}>
-                            <Icon className="w-5 h-5" />
+                      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
+                        <div className="flex items-start space-x-3 sm:space-x-4">
+                          <div className={`p-2.5 sm:p-3 rounded-xl border ${exp.color} shrink-0 mt-0.5`}>
+                            <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                           </div>
                           <div>
-                            <h5 className="text-base font-bold text-white">{exp.role}</h5>
-                            <p className="text-sm font-medium text-blue-400">{exp.company}</p>
-                            <p className="text-sm text-slate-400 mt-2 leading-relaxed">
+                            <div className="flex items-center justify-between sm:justify-start gap-2">
+                              <h5 className="text-sm sm:text-base font-bold text-white">{exp.role}</h5>
+                              <span className="text-[10px] sm:text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700 sm:hidden">
+                                {exp.period}
+                              </span>
+                            </div>
+                            <p className="text-xs sm:text-sm font-medium text-blue-400 mt-0.5">{exp.company}</p>
+                            <p className="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">
                               {exp.description}
                             </p>
-                            <div className="flex flex-wrap gap-2 mt-3">
+                            <div className="flex flex-wrap gap-1.5 sm:gap-2 mt-3">
                               {exp.tags.map((tag) => (
                                 <span
                                   key={tag}
-                                  className="px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700"
+                                  className="px-2 sm:px-2.5 py-0.5 rounded-full text-[11px] sm:text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700"
                                 >
                                   {tag}
                                 </span>
